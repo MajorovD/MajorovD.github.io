@@ -34,7 +34,7 @@ const anchor = (id: string) => (isHome ? `#${id}` : `${u('/')}#${id}`);
           <a href={anchor('about')}>Обо мне</a>
           <a href={anchor('contacts')}>Контакты</a>
         </nav>
-        <a class="btn btn--ghost btn--small" href={home.links.resume} target="_blank" rel="noopener">Резюме <span class="pdf">PDF</span></a>
+        <a class="btn btn--ghost btn--small" href={home.links.resume} download="Dmitry-Mayorov-CV.pdf">Резюме <span class="pdf">PDF</span></a>
       </div>
     </header>
     <main>
